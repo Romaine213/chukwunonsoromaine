@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* App-level layout helpers */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-900 dark:text-slate-100;
+}
